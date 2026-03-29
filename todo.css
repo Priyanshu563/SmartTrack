@@ -1,0 +1,49 @@
+/* ================= TO-DO PAGE ================= */
+
+.todo-page {
+  text-align: center;
+  background: #f4f4f4;
+  min-height: 100vh;
+  padding-top: 20px;
+}
+
+.todo-page h1 {
+  margin-bottom: 20px;
+}
+
+/* INPUT BOX */
+.todo-page .todo-box input {
+  padding: 10px;
+  width: 200px;
+}
+
+.todo-page .todo-box button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+/* TASK LIST */
+.todo-page ul {
+  list-style: none;
+  padding: 0;
+}
+
+.todo-page li {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 8px;
+}
+
+/* CLEAR BUTTON */
+.todo-page .clear-btn {
+  margin-top: 20px;
+  padding: 10px;
+  background: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
